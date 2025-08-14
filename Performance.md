@@ -18,4 +18,4 @@
   * Anomaly has an issue where you pay twice if you are gpu bound. Don't be gpu bound. (This mod partially fixes it)
 
 ### How to determine cpu/gpu bound
-<img width="1357" height="914" alt="this-is-useless" src="https://github.com/user-attachments/assets/10069235-a5c7-4782-a3b4-39deddd46f2e" />
+<img width="679" height="457" alt="this-is-useless" src="https://github.com/user-attachments/assets/8b9ac343-75d4-4751-89b4-5b7c0d3465fe" />
