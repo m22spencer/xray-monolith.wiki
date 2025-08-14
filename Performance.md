@@ -13,3 +13,9 @@
 
 * Anomaly always maxes out one core
   * Anomaly framelimiter is busy-wait, not sleep based.  If enabled, one core will always be tied up, but is not being used.
+
+* Anomaly is very cpu heavy
+  * Anomaly has an issue where you pay twice if you are gpu bound. Don't be gpu bound. (This mod partially fixes it)
+
+### How to determine cpu/gpu bound
+<img width="1357" height="914" alt="this-is-useless" src="https://github.com/user-attachments/assets/10069235-a5c7-4782-a3b4-39deddd46f2e" />
