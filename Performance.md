@@ -12,7 +12,7 @@
   * Anomaly is multithreaded, and places several items on background threads. (Physics/HOM/Audio/etc)
 
 * Anomaly always maxes out one core
-  * Anomaly framelimiter is busy-wait, not sleep based.  If enabled, one core will always be tied up, but is not being used.
+  * Anomaly framelimiter is busy-wait, not sleep based.  If enabled, the main gamelogic core will burn[waste] cpu time while idle.
 
 * Anomaly is very cpu heavy
   * Anomaly has an issue where you pay twice if you are gpu bound. Don't be gpu bound. (This mod partially fixes it)
