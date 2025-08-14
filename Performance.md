@@ -1,7 +1,7 @@
 # Common misinformation
-### PiP halves fps
+### PiP halves fps regardless of settings
 
-* PiP does not halve fps, the framelimiter has a bug that sets your PiP framerate to half of your target framelimit.
+* PiP does not halve fps, the framelimiter has a bug that sets your PiP framerate to half of your target framelimit. (Does not impact this mod)
 
 ### PiP renders the game twice
 
