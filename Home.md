@@ -1,1 +1,1 @@
-Welcome to the xray-monolith wiki!
+[Performance](https://github.com/m22spencer/xray-monolith/wiki/Performance)
