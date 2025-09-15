@@ -1,9 +1,12 @@
+
+
 ### Installation
-1. Download and install the release file to MO2
-2. Place at priority 0
-3. Refresh data window
-4. Add `..Anomaly-PIP.bat` as executable
-5. Select `..Anomaly-PIP` from the executable dropdown, and hit `Run`
+1. If you have any old versions of this mod enabled, disable them.
+2. Download and install the release file to MO2
+3. Place at priority 0
+4. Refresh data window
+5. Add `..Anomaly-PIP.bat` as executable
+6. Select `..Anomaly-PIP` from the executable dropdown, and hit `Run`
 
 https://github.com/user-attachments/assets/cad30c65-4cd5-4467-92ee-06c943de641f
 
